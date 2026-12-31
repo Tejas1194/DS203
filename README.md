@@ -22,9 +22,11 @@ Course project for DS 203 Programming for Data Science at IIT Bombay (2023), by 
 
 | File | What it is |
 |---|---|
-| `E11_report_22B4508.pdf` | Report, the best place to start |
-| `e11_PCA_part2_combined.ipynb` | Main notebook |
-| `E11_code_22b4508.pdf` | Code with its output |
-| `e11.csv`, `e11_2.csv` | Plant data |
+| `docs/report.pdf` | Report, the best place to start |
+| `plant_analysis.ipynb` | Main notebook |
+| `docs/code_with_output.pdf` | Code with its output |
+| `data/` | Plant data |
 
 The notebook reads `first11removed.csv`, an intermediate file that is not in this repository, so it will not run from start to finish as it is.
+
+The assignment handout is on the `archive` branch.
